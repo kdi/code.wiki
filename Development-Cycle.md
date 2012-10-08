@@ -14,7 +14,7 @@ When tagging projects you should assume the conventions of [3 decimal versioning
 In addition, there is a definite convention of how "alpha" and "beta" translate to version numbers. Specifically:
 * alpha: > x.5.0
 * beta: > x.9.0
-* stable: > x.0.x
+* stable: > x.0.0, < x.1.0
 
 In a sequence this looks like: 
 ```
@@ -22,7 +22,7 @@ In a sequence this looks like:
 
 ```
 
-Since "alpha" is considered an an early version of the software with a number of possible missing features and runtime errors. That's why more version numbers are distributed from alpha->beta rather than from beta->stable release
+Since "alpha" is considered an early version of the software, possibly with a number of missing features and runtime errors. That's why more version numbers are distributed from alpha->beta rather than from beta->stable.
 
 
 ## Milestone != Release
