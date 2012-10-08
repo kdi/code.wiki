@@ -28,7 +28,7 @@ In a sequence this looks like:
 
 * There is a "buffer" between x.0.0 and x.1.0 that's preserved for patches of the public release. No additional features or improvements should be included in those commits (just bug fixing).
 
-* The "blank" area between x.1.0 and x.5.0 is left for experimentation until the feature set for the next release is realised. By the time we enter a new "alpha" phase the feature set should be finalised and the alphas should be only conserved about the implementation of those features (and not adding more to the lsit). 
+* The "blank" area between x.1.0 and x.5.0 is left for experimentation until the feature set for the next stable release is realised. By the time we enter a new "alpha" phase the feature set should be finalised and the alphas should be only conserved about the implementation of those features (and not adding more to the lsit). 
 
 
 ## Milestone != Release
