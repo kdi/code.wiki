@@ -18,7 +18,7 @@ In addition, there is a definite convention of how "alpha" and "beta" translate 
 
 In a sequence this looks like: 
 ```
-... -> x.5.0 -> **alpha(s)** -> x.9.0 -> **beta(s)** -> (x+1).0.0 -> **stable(s)** -> (x+1).1.0 -> ...
+... -> x.5.0 -> alpha(s) -> x.9.0 -> beta(s) -> (x+1).0.0 -> stable(s) -> (x+1).1.0 -> ...
 
 ```
 
