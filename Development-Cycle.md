@@ -1,4 +1,3 @@
-
 # Versioning
 
 When tagging projects you should assume the conventions of [3 decimal versioning](http://pear.php.net/manual/en/guide.users.concepts.version.php) apply, excerpt follows: 
@@ -19,7 +18,7 @@ In addition, there is a definite convention of how "alpha" and "beta" translate 
 
 In a sequence this looks like: 
 ```
-x.5.0 -> alpha -> 
+... -> x.5.0 -> **alpha(s)** -> x.9.0 -> **beta(s)** -> (x+1).0.0 -> **stable(s)** -> (x+1).1.0 -> ...
 
 ```
 
@@ -36,4 +35,3 @@ By tradition, all the small releases lead up to a more significant release - thu
 # References
 
 PEAR Manual :: Package version: http://pear.php.net/manual/en/guide.users.concepts.version.php
-
