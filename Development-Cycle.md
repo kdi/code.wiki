@@ -12,9 +12,9 @@ When tagging projects you should assume the conventions of [3 decimal versioning
 
 
 In addition, there is a definite convention of how "alpha" and "beta" translate to version numbers. Specifically:
-* alpha: >= x.5.0, , < x.9.0
-* beta: >= x.9.0, < (x+1).0.0
-* stable: >= x.0.0, < x.1.0
+* x.5.0 <= **alpha** < x.9.0
+* x.9.0 <= **beta** < (x+1).0.0
+* x.0.0 <= **stable** < x.1.0
 
 In a sequence this looks like: 
 ```
