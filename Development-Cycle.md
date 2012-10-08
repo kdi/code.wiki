@@ -1,0 +1,39 @@
+
+# Versioning
+
+When tagging projects you should assume the conventions of [3 decimal versioning](http://pear.php.net/manual/en/guide.users.concepts.version.php) apply, excerpt follows: 
+
+> Package versions can be abstractly referred to as X.Y.Z. For version 1.2.3, X is 1, Y is 2 and Z is 3.
+> ...
+> These three questions can be used to determine how to increase the version number:
+> 
+> * Breaking backwards compatibility? Yes = increment X, set Y = Z = 0
+> * Adding new features? Yes = increment Y, set Z = 0
+> * Fixing bugs? Yes = increment Z
+
+
+In addition, there is a definite convention of how "alpha" and "beta" translate to version numbers. Specifically:
+* alpha: > x.5.0
+* beta: > x.9.0
+* stable: > x.0.x
+
+In a sequence this looks like: 
+```
+x.5.0 -> alpha -> 
+
+```
+
+Since "alpha" is considered an an early version of the software with a number of possible missing features and runtime errors. That's why more version numbers are distributed from alpha->beta rather than from beta->stable release
+
+
+## Milestone != Release
+
+Releases split in 3 decimals can be scheduled/produced irregularly. 
+
+By tradition, all the small releases lead up to a more significant release - thus the milestone should be tied to one of the "major" releases, preferably complete new versions (1.0, 2.0 ...) or intermediate releases (1.5, 2.5 ...)
+
+
+# References
+
+PEAR Manual :: Package version: http://pear.php.net/manual/en/guide.users.concepts.version.php
+
