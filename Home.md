@@ -1,4 +1,4 @@
-Welcome to the kdi.github.com wiki!
+Welcome to code::kdi.co
 
 ## Table of contents
 
