@@ -1,3 +1,6 @@
 Welcome to the kdi.github.com wiki!
 
-[Development-Cycle](./wiki/development-cycle)
+## Table of contents
+
+* [Guides](./wiki/guides)
+* [Talks](./wiki/talks)
