@@ -1,3 +1,3 @@
 Welcome to the kdi.github.com wiki!
 
-[Development-Cycle](./development-cycle)
+[Development-Cycle](./wiki/development-cycle)
