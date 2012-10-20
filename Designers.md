@@ -1,4 +1,4 @@
-
+Outlining the procedures / tools around designing. 
 
 # Fonts 
 
