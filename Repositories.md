@@ -1,4 +1,4 @@
-All KDI projects use **git** as the repository of choice. Some repos are hosted on github but most are available on privately owned server(s) 
+All KDI projects use **git** as the repository of choice. Some repos are hosted on Github but most are available on privately owned server(s) 
 
 There are three categories of "insterest" for KDI: 
 * web
