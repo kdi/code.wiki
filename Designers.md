@@ -14,11 +14,12 @@ Thus the icons need to be in a vector format...
 
 We use [Iconmoon](http://icomoon.io/app/) for the generation.
 
-# Guideline for creating fonts in Iconmoon
+# Guideline for importing vectors in Iconmoon
 
 * Strokes get ignored by the app. You can convert them to fills.
 * Unite/combine your fills.
 * Avoid using white fills. All of your fills will have one color after importing.
+
 (information direct from Iconmoon)
 
 
