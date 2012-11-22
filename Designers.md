@@ -14,12 +14,12 @@ Thus the icons need to be in a vector format...
 
 We use [Iconmoon](http://icomoon.io/app/) for the generation.
 
-# Guideline for creating fonts in iconmoon
+# Guideline for creating fonts in Iconmoon
 
-* iconmoon ignores outlines
-
-* original vector artwork should be 2000 x 2000 pixels, full bleed 
-
+* Strokes get ignored by the app. You can convert them to fills.
+* Unite/combine your fills.
+* Avoid using white fills. All of your fills will have one color after importing.
+(information direct from Iconmoon)
 
 
 ## Resources: 
