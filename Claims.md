@@ -11,4 +11,4 @@ Here are some of the things we believed in through the years (some more valid th
 
 ## 2012
 * WebGL is the only graphics engine you'll need installed on your machine 
-* The server can be smarter than just serving the "static" content - in such a case no build process is necessary
+* The server can be smarter than just serving the "static" content - in such a case no build process should be necessary
