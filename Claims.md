@@ -4,7 +4,7 @@ Here are some of the things we believed in through the years (some more valid th
 
 ## 2009 
 * Semantics don't help - they confuse
-* A developer excels when he operates on a single platform. And the platform has already been defined by the W3C.
+* A developer excels when he/she operates on a single platform. And the platform has already been defined by the W3C.
 
 ## 2011
 * OOCSS is better than Pre-processors
