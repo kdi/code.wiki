@@ -1,0 +1,14 @@
+To create an innovative startup you'll need by definition to make some risks and have an outlook for the future. 
+
+Here are some of the things we believed in through the years (some more valid than others) 
+
+## 2009 
+* Semantics don't help - they confuse
+* A developer excels when he operates on a single platform. And the platform has already been defined by the W3C.
+
+## 2011
+* OOCSS is better than Pre-processors
+
+## 2012
+* WebGL is the only graphics engine you'll need installed on your machine 
+* Less is best! 
