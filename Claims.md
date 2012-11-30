@@ -1,4 +1,4 @@
-To create an innovative startup you'll need by definition to make some risks and have an outlook for the future. 
+To create an innovative startup you'll need by definition to take some risks and have an outlook for the future to make decisions in the technologies you adopt. 
 
 Here are some of the things we believed in through the years (some more valid than others) 
 
