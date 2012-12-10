@@ -39,5 +39,5 @@ HTML code example:
 ```
 <ul class="social">
     <li><a href="" rel="linkedin"><i aria-hidden="true" data-icon="&#x24;"></i><span> Share on LinkedIn</span></a></li>
-   </ul>
+</ul>
 ```
