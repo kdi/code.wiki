@@ -31,13 +31,13 @@ Put the following snippet in the main css.
 Alternately you can include font-face less here:
 [https://raw.github.com/commons/less/master/mixins/font-face.less](https://raw.github.com/commons/less/master/mixins/font-face.less)
 and call your font face in your main css with the following syntax
-
+```
 .font-face('iconset', 'fonts');
-
+```
 
 HTML code example:
-``
+```
 <ul class="social">
     <li><a href="" rel="linkedin"><i aria-hidden="true" data-icon="&#x24;"></i><span> Share on LinkedIn</span></a></li>
    </ul>
-``
+```
