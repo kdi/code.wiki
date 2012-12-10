@@ -2,7 +2,8 @@ We use Phonegap build.
 
 ##Tools
 
-*Weinre
+* Weinre
+
 The dot files will install weinre for you if you run the setup process.
 
 Alternately you can install it manually:
