@@ -1,5 +1,5 @@
 Information how we work at K&D Interactive...
 
-[Development-Cycle](./development-cycle)
+[Development-Cycle](./Development-Cycle)
 
 _Efficient is always better than fast_
