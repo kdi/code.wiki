@@ -2,10 +2,10 @@ If you need explanation on any given task, please refer to this page first. If i
 
 Simply put, this is the definitive place on how we work.
 
-[Development Cycle](./Development-Cycle)
-[Programming](./Programming) 
-[Copywriting](./Copywriting) 
-[Mobile Development](./Mobile-Development) 
+* [Development Cycle](./Development-Cycle)
+* [Programming](./Programming) 
+* [Copywriting](./Copywriting) 
+* [Mobile Development](./Mobile-Development) 
 
 Remember: 
 > _Efficient is always better than fast_
