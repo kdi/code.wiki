@@ -1,5 +1,12 @@
-Information how we work at K&D Interactive...
+If you need explanation on any given task, please refer to this page first. If it's not recorded - please go ahead an record it. 
 
-[Development-Cycle](./Development-Cycle)
+Simply put, this is the definitive place on how we work.
+
+[Development Cycle](./Development-Cycle)
+[Programming](./Programming) 
+[Copywriting](./Copywriting) 
+[Mobile Development](./Mobile-Development) 
+
+Remember: 
 
 _Efficient is always better than fast_
