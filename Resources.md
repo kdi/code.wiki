@@ -1,7 +1,11 @@
+A one page list of all the things you'll need to work at KDI - some more important than others ;) 
+
+## Git 
+
+* Emoji commits: http://www.emoji-cheat-sheet.com/
 
 
-## Browser Testing: 
+## Browser Testing
 
 * Ringmark: http://rng.io/
-
 
