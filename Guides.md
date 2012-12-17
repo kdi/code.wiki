@@ -8,6 +8,4 @@ Simply put, this is the definitive place on how we work.
 [Mobile Development](./Mobile-Development) 
 
 Remember: 
-```
-_Efficient is always better than fast_
-```
+> _Efficient is always better than fast_
