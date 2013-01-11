@@ -41,3 +41,27 @@ HTML code example:
     <li><a href="" rel="linkedin"><i aria-hidden="true" data-icon="&#x24;"></i><span> Share on LinkedIn</span></a></li>
 </ul>
 ```
+
+# Following is a list of suggested keycodes for common icons
+
+Linked In = $
+
+Twitter = #
+
+Facebook = !
+
+Github = *
+
+Star = &
+
+HTML5 = %
+
+CSS3 = ^
+
+Home = ~
+
+Location = @
+
+New Window = +
+
+Email = -
