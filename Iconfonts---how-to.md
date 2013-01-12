@@ -50,9 +50,11 @@ Twitter = #
 
 Facebook = !
 
-Github = *
+Google Plus = +
 
-Star = &
+Github = ?
+
+Star = *
 
 HTML5 = %
 
@@ -60,8 +62,13 @@ CSS3 = ^
 
 Home = ~
 
-Location = @
+Location = .
 
-New Window = +
+New Window = >
 
-Email = -
+Email = @
+
+Heart = <
+
+Chat = "
+
