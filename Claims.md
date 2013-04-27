@@ -13,3 +13,7 @@ Here are some of the things we believed in through the years (some more valid th
 * WebGL is the only graphics engine you'll need installed on your machine 
 * The server can be smarter than just serving the "static" content - in such case no build process should be necessary
 * It's all about implementation, not necessarily innovation.  
+
+## 2013 
+
+* ONE level of nesting should be ENOUGH for most applications. If you require more nesting in your logic you probably have an OO architecture issue.  
