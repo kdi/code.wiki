@@ -16,4 +16,4 @@ Here are some of the things we believed in through the years (some more valid th
 
 ## 2013 
 
-* ONE level of nesting should be ENOUGH for most applications. If you require more nesting in your logic you probably have an OO architecture issue.  
+* ONE nesting level should be ENOUGH for most applications. If you require more nesting in your logic you probably have an OO architecture issue.  
