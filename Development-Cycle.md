@@ -41,3 +41,4 @@ By tradition, all the small releases lead up to a more significant release - thu
 # References
 
 * PEAR Manual :: Package version: http://pear.php.net/manual/en/guide.users.concepts.version.php
+* Semantic versioning: http://semver.org/
