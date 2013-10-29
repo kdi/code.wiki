@@ -3,3 +3,4 @@ This documentation is intended for intermediate developers that have experience 
 * [Introduction](./Design:-Introduction)
 * [Specifications](./Design:-Specifications)
 * [Conventions](./Design:-Conventions)
+* [Templates](./Design:-Templates)
