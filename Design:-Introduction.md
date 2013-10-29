@@ -1,4 +1,3 @@
-
 ## The Purpose
 
 To create a website that is standards compliant, will reach the larger audience possible in any medium and will be easy to update, even by a non-developer.
