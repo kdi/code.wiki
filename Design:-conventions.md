@@ -49,7 +49,7 @@ Do the same in the CSS documents, ex.:
 
 This improves reading of the code.
 
-Assign each style attribute to the largest group it is applicable. For example if you have a number of <h3> titles and all of them need to be "margin: 0, padding: 0" define it once on the tag style and not in every different occurrence. Then you can make the variations (ex. different background images) on separate classes for each <h3>.
+Assign each style attribute to the largest group it is applicable. For example if you have a number of ```<h3>``` titles and all of them need to be ```margin: 0, padding: 0``` define it once on the tag style and not in every different occurrence. Then you can make the variations (ex. different background images) on separate classes for each <h3>.
 
 ## The DON'Ts
 
