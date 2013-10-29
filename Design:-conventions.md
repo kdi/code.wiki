@@ -2,8 +2,10 @@
 
 When you get a new design in your hands don't rush to start coding. It's better to take your time and do it right the first time rather than spending time fixing the same design again and again. In the end, developing will be faster and our internal communication will be less stressful.
 
-Think how the content should appear in the source to be easier to read, regardless of the design. For example footer links are more organized when placed in a <ul> list format, even though they are laid out horizontally in most websites.
+Think how the content should appear in the source to be easier to read, regardless of the design. For example footer links are more organised when placed in a ```<ul>``` list format, even though they are laid out horizontally in most websites.
+
 Imagine how the page with that structure will look when stripped out of any graphics or formatting. Ideally we want the website to be usable even without any style sheet.
+
 Try to find ways to form this HTML structure into the desired design by applying the necessary styles, rather than working the other way around - hacking the structure to fit the design.
 
 ## Useful Tools
@@ -17,7 +19,7 @@ Validate your code, frequently and persistently, with http://validator.w3.org/
 
 ## The DOs
 
-Always think double when constructing a web template: What is the best way to do it with CSS and what will happen if there's no CSS? Have in mind the default state of the HTML tags. So, <div>, <p>, <hX>, <li> are by default block elements which means they will try to take the full length of the screen and force everything underneath them. While, <a>, <span> are by default inline which means they only take up the space of their contents and allow other elements beside them. You can make a link <a> "display: block;" if that suits you in the design but you should remember how it's going to fall back without CSS.
+Always think double when constructing a web template: What is the best way to do it with CSS and what will happen if there's no CSS? Have in mind the default state of the HTML tags. So, <div>, <p>, <hX>, <li> are by default block elements which means they will try to take the full length of the screen and force everything underneath them. While, ```<a>```, ```<span>``` are by default inline which means they only take up the space of their contents and allow other elements beside them. You can make a link <a> "display: block;" if that suits you in the design but you should remember how it's going to fall back without CSS.
 In the CSS file, write the styles in the order the page is parsed, from top to bottom and from left to right. Put parent styles in front of the styles of their content. When the style list becomes too lengthy you can split the styles in groups in different style files. The name of the style file should be descriptive of its content and contain only one type of styles (except probably from the original style sheet that contains all the rest of the styles, named main.css).
 When you have important text that should be displayed as an image (most likely due to a custom font) you always place it as a background in a block element and then insert the text inside, between <span> tags. From there on, all you have to do is insert in CSS "display: none;" for the <span> tag and the dimensions of the image in the width and height of the block element. That way you'll have the image displaying when the CSS is available and the text visible when the CSS is unavailable. In addition the text is in the source code, available for grabs by the search engines. This produces cleaner code overall, separating these elements from the content but not treating them improperly like images, which will also make your stylesheet definitions easier.
 Use the right tag at the right place. Applying styles can give you a lot of freedom, making it possible to achieve the same result with a number of ways. Some ways though are better than others. For example, if you have a listing title, don't use a <span> tag to emphasize the name and separate it from the description, instead use an <h4> tag that will do all this automatically.
