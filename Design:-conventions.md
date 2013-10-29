@@ -53,11 +53,11 @@ Assign each style attribute to the largest group it is applicable. For example i
 
 ## The DON'Ts
 
-Don't use tables for the basic layout. Everything can be done with <div> layers and CSS.
+Don't use tables for the basic layout. Everything can be done with ```<div>``` layers and CSS.
 Don't use inline styles. Most graphic layouts are designed with some organizing logic behind them. You need to decrypt this logic and create styles for each group of objects. Repeating the same styles for each element is simply inefficient.
 Don't be afraid to use an id and a class on the same element. The class defines the general style of this type of content and the id specifies the individual characteristics of the specific block.
 Don't worry about nesting tags - some of the browser quirks can be overcome only this way. On the other hand, don't do unnecessary nesting. When something can be done simpler, while following the same standards-compliant logic, use the simple way.
-Don't put unnecessary line-breaks <br />. Most of the time this separation can be achieved with block elements that automatically push things under them (<p>,<div>,<hX>) Then you can specify the space between them with a margin attribute (top or bottom).
+Don't put unnecessary line-breaks ```<br>```. Most of the time this separation can be achieved with block elements that automatically push things under them (```<p>,<div>,<hX>```) Then you can specify the space between them with a margin attribute (top or bottom).
 When margin causes problems (for example after a clear float, margin-top doesn't register in Firefox) don't introduce other complicated structures. First try to interchange it with a padding. Some of the times this could be a viable solution.
 Remember though not to use padding on the sides with width or padding vertically with height.
 Important: Don't Re-invent yourself. Designers are often intrigued in finding new ways to do things. But there are proven ways to do certain things. Each layout should be structured with the same principles and each style sheet should feature the same naming techniques. The Specifications give some help on this matter.
