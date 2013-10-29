@@ -23,6 +23,7 @@ When you have important text that should be displayed as an image (most likely d
 Use the right tag at the right place. Applying styles can give you a lot of freedom, making it possible to achieve the same result with a number of ways. Some ways though are better than others. For example, if you have a listing title, don't use a <span> tag to emphasize the name and separate it from the description, instead use an <h4> tag that will do all this automatically.
 There should be some visual representation of the hierarchy in the HTML source. Ideally each children tag should be two spaces in from the parent tag.
 Try to define the attributes in the CSS document in the same order, preferably based on importance (although that is subjective). The logic behind this is that the most important features are parsed first and could help the page load better (without re-formatting). Even a partial style download (due to a temporary downtime) could benefit from this. And on the development side, it does make editing easier when you find the attribute where you are expecting it to be. The order we'll use for the BullRoarer websites is this:
+```
 z-index: 
 display: 
 float:
@@ -42,7 +43,8 @@ Insert comment tags in your source code to separate the basic parts of the web t
 Do the same in the CSS documents, ex.:
 
 /* Header */ 
- ...
+```
+
 This improves reading of the code.
 
 Assign each style attribute to the largest group it is applicable. For example if you have a number of <h3> titles and all of them need to be "margin: 0, padding: 0" define it once on the tag style and not in every different occurrence. Then you can make the variations (ex. different background images) on separate classes for each <h3>.
@@ -58,11 +60,12 @@ When margin causes problems (for example after a clear float, margin-top doesn't
 Remember though not to use padding on the sides with width or padding vertically with height.
 Important: Don't Re-invent yourself. Designers are often intrigued in finding new ways to do things. But there are proven ways to do certain things. Each layout should be structured with the same principles and each style sheet should feature the same naming techniques. The Specifications give some help on this matter.
 
-[edit] Debugging with the Web Developer Toolbar
+## Debugging with the Web Developer Toolbar
 
 This toolbar provides a number of options to output information on the page you are currently viewing in Firefox. There are sections dealing with CSS, images or block content. If you're a first time user, you might get overwhelmed with all the features, but if you get accustomed in using it you will be able to evaluate your design easily , making debugging almost a hobby. I'll mention here some of the main functions to get you going:
 
-Make sure your toolbar is visible :)
+**Make sure your toolbar is visible :)**
+
 Under Tools you'll find many validators. You should always aim for a perfect validation in the HTML part (as there is no real reason of not being standards compliant) and minimize the number of errors in the CSS (since the browser quirks do make us hack the CSS a bit)
 Under Outline you will find the option "Outline Block Level Elements". This is the single most important tool for evaluating the quality of your design. The main thing you should look is that the divs are not overlapping - that's a sign that you are diverting from the original design. In addition you can use the CTRL+SHIFT+Y combination to view the styles that are applied to any element of the page by clicking on it.
 Another important feature is in the CSS tab, where it says "Disable --> All Styles". With that option you can see your page stripped down without any styles. As mentioned earlier, it is important for the website to be usable in that form as well, so that we don't block out the mobile phone users. On a second level we can specify a different stylesheet just for mobile phones, but it would be good if the site was clean enough to only require color styling and not changes in a structural level. With the stylesheet disabled, the objective is to have everything visible in their pure text form, even the image headers must be available as text.
