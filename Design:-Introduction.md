@@ -12,7 +12,7 @@ This makes the source more readable and easily editable. For this, the use of CS
 
 ### Following the standards
 
-HTML5 is the dominant format for creating websites these days. We are going to use the "XHTML traditional" document type for every web page we create unless specified otherwise.
+HTML5 is the dominant format for creating websites these days. We are going to use the "HTML5 doctype" document type for every web page we create unless specified otherwise.
 
 ### Search engines matter
 
