@@ -15,7 +15,7 @@ Analysing on the different parts:
 * ID:... 
 * Title:... 
 
-Ultimately what we're looking at is something like this
+Ultimately what you're looking at is something like this
 ```
 [I140512] Havenbase - Dashboard UI
 ```
