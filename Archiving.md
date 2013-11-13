@@ -1,6 +1,4 @@
-When work is complete on any project, it is archived for future reference if needed. 
-
-Be sure to have access privileges to the shared folder ```Archive``` before you commence work. 
+When work is complete on any project it is archived for future reference. So be sure to have access privileges to the shared folder ```Archive``` before you commence work. 
 
 Archiving is achieved predominantly on a **per task** basis. When you're ready to move onto the next task, archive your workfiles of the previous task in the _Archive_ folder. 
 
