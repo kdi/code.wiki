@@ -17,7 +17,7 @@ Analysing on the different parts:
 
 Ultimately what you're looking at is something like this
 ```
-[I140512] Havenbase - Dashboard UI
+[I140512-19356679208] Havenbase - Dashboard UI
 ```
 To aid in the creation of the ```ID``` you may use this web tool: 
 
@@ -47,5 +47,4 @@ The structure in each one of these folders is more fluid and left at the develop
 ## Other conventions
 
 * Old workfiles are put in a history folder under ```development/_old```
-
 
