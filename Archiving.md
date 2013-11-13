@@ -46,5 +46,5 @@ The structure in each one of these folders is more fluid and left at the develop
 
 ## Other conventions
 
-* Old workfiles are put in a history folder under ```development/_old```
+* Outdated workfiles are not deleted, rather placed in a history folder under ```development/_old```
 
