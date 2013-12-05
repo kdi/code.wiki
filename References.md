@@ -2,13 +2,13 @@
 
 ### [Github styleguide](https://github.com/styleguide)
 
-Although Github is using technologies we're not (like Ruby) and their style of coding differs in many arreas (ex. we "embrace" curly brackets), it's still a nice read. 
+Although Github is using technologies we're not (like Ruby) and their style of coding differs in many areas (ex. we "embrace" curly brackets), it's still a nice read. 
 
-### [Valve's Intro](https://github.com/styleguide)
+### [The Valve Handbook for New Employee](http://media.steampowered.com/apps/valve/Valve_NewEmployeeHandbook.pdf)
+The 56-page handbook is worth a read. Not only is it full of fantastic illustrations and step-by-step guides on things like how there is no corporate hierarchy, but it's also got details on how their product development is done.
 
-
-### [Apple manifesto (2011)](https://github.com/styleguide)
-
+### [Apple's Manifesto For Innovation and Success](https://github.com/styleguide)
+In 2009 when Steve Jobs went on medical leave, Tim Cook laid out Apple’s manifesto for what it does, why it does it, and how it will be done. This was to prove that the company is great no matter who is at the helm. 
 
 ## Articles
 
