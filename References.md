@@ -7,7 +7,7 @@ Although Github is using technologies we're not (like Ruby) and their style of c
 ### [The Valve Handbook for New Employee](http://media.steampowered.com/apps/valve/Valve_NewEmployeeHandbook.pdf)
 The 56-page handbook is worth a read. Not only is it full of fantastic illustrations and step-by-step guides on things like how there is no corporate hierarchy, but it's also got details on how their product development is done.
 
-### [Apple's Manifesto For Innovation and Success](https://github.com/styleguide)
+### [Apple's Manifesto For Innovation and Success](http://code.kdi.co/docs/apple_manifesto_2009.png)
 In 2009 when Steve Jobs went on medical leave, Tim Cook laid out Apple’s manifesto for what it does, why it does it, and how it will be done. This was to prove that the company is great no matter who is at the helm. 
 
 ## Articles
