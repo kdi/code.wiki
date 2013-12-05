@@ -8,13 +8,13 @@ To aid ourselves in the expression of a perspective we created [Gistalks](http:/
 
 Here is a sample of the talks compiled as an excuse for discussion: 
 
-* [What can we learn from web startups?](http://gistalks.makesit.es/#tracend/3126670)
-* [Brisk: Concept (2012)](http://gistalks.makesit.es/#tracend/3338374)
-* [Talk: Designing for the Big Screen](http://gistalks.makesit.es/#tracend/3846344)
-* [JavaScript for Performance Sensitive Applications](http://gistalks.makesit.es/#tracend/3856196)
-* [Machines can't say NO](http://gistalks.makesit.es/#tracend/3943192)
-* [The Intelligent Struggle](http://gistalks.makesit.es/#tracend/3979152)
-* [Dialogue (in video games)](http://gistalks.makesit.es/#tracend/3990608)
+* [What can we learn from web startups?](http://gistalks.com/#tracend/3126670)
+* [Brisk: Concept (2012)](http://gistalks.com/#tracend/3338374)
+* [Talk: Designing for the Big Screen](http://gistalks.com/#tracend/3846344)
+* [JavaScript for Performance Sensitive Applications](http://gistalks.com/#tracend/3856196)
+* [Machines can't say NO](http://gistalks.com/#tracend/3943192)
+* [The Intelligent Struggle](http://gistalks.com/#tracend/3979152)
+* [Dialogue (in video games)](http://gistalks.com/#tracend/3990608)
 
 ## Articles
 
