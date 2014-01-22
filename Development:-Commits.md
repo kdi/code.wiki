@@ -12,7 +12,7 @@ You are free to express yourself but there are certain conventions that may help
 
 Bugfixes use the ```zap``` emoji:
 ```
-:zap: this is a bugfix
+/:zap/: this is a bugfix
 ```
 
 Non important commits (like fixing whitespace) use the ```zzz``` emoji
