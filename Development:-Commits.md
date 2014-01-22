@@ -4,6 +4,8 @@ If there's thing you need to remember, it's:
 
 > A constant commit stream builds up the communication during development and a more solid ground for product development.
 
+Taken from: [New order of Cloud Game Dev](https://medium.com/makesites-insider/318009a74de5)
+
 
 ## Further reading
 
