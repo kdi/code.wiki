@@ -2,7 +2,6 @@ If you need explanation on any given task, please refer to this page first. If i
 
 Simply put, this is the definitive place on how we work.
 
-* [Development Cycle](./Development-Cycle)
 * [Front-end](./Front-end) 
 * [Programming](./Programming) 
 * [Copywriting](./Copywriting) 
