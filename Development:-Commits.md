@@ -2,7 +2,7 @@ All our work is done through git repos, either hosted on Github or privately. Ap
 
 If there's thing you need to remember, it's:
 
-> Frequent code commits are essential for build
+> A constant commit stream builds up the communication during development and a more solid ground for product development.
 
 
 ## Further reading
