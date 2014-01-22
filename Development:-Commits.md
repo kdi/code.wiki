@@ -6,6 +6,30 @@ If there's thing you need to remember, it's:
 
 Taken from: [New order of Cloud Game Dev](https://medium.com/makesites-insider/318009a74de5)
 
+## Messages
+
+You are free to express yourself but there are certain conventions that may help you read through the commit logs more easily, and in extension you are asked to follow the tradition to help others. 
+
+Bugfixes use the ```zap``` emoji:
+```
+:zap: this is a bugfix
+```
+
+Non important commits (like fixing whitespace) use the ```zzz``` emoji
+```
+:zzz: don't pay attention to me
+```
+
+New builds, mostly of libs have the ```wrench``` emoji:
+```
+:wrench: build X.X.X
+```
+
+When releasing we tag and assign the ```gem``` icon
+```
+:gem: version X.X.X
+```
+
 
 ## Further reading
 
