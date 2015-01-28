@@ -14,3 +14,14 @@ We are also a small group of people so we needed tools that made us do less work
 
 That meant creating a set of re-usable components/frameworks that we can off-load all the mundane tasks like unit testing and minifying to the dealt automatically. That way our end product is up to par without extra effort. 
 
+
+## REST
+
+Using the REST API:
+
+
+* ```POST``` to create an item
+* ```PUT``` to update an item
+* ```GET``` to retrieve an item
+* ```DELETE ``` to delete an item
+
