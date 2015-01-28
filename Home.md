@@ -1,5 +1,5 @@
 
-> Propter populum Code - 
+> Propter populum Codice - 
 Code for the sake of people (literal: Because people code)
 
 
