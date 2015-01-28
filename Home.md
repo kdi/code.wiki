@@ -1,4 +1,8 @@
-Welcome to code::kdi.co
+
+> Propter populum Code
+Code for the sake of people (literal: Because people code)
+
+
 
 ## Table of contents
 
