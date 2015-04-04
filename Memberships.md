@@ -1,4 +1,4 @@
-At the heart of our revenue business are the premium memberships we provide for our services. **All memberships are monthly**. We want to be reasonable in our pricing and if possible not exceed the psychological bar of $10. 
+At the heart of our revenue model are the premium memberships we provide for our services. **All memberships are monthly**. We want to be reasonable in our pricing and if possible not exceed the psychological bar of $10. 
 
 The services are priced using a simple ruleset, trying to keep it as simple as possible both for the consumer and our financial records. Basically there are three brackets for pricing (most) products: 
 
