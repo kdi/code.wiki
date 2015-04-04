@@ -1,6 +1,6 @@
 
 > Propter populum Codice - 
-Code for the sake of people (literal: Because people code)
+Code for the sake of people
 
 
 
