@@ -13,3 +13,4 @@ In 2009 when Steve Jobs went on medical leave, Tim Cook laid out Apple’s manif
 ## Articles
 
 * [5 Manifestos for Art, Life & Business](http://99u.com/articles/7005/5-manifestos-for-art-life-business)
+* [Talking Type](http://jessicahische.is/talkingtype) by [@jessicahische](http://twitter.com/jessicahische)
