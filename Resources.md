@@ -4,6 +4,10 @@ A one page list of all the things you'll need to work at KDI - some more importa
 
 * Emoji commits: http://www.emoji-cheat-sheet.com/
 
+## Tools
+* Fonts
+https://www.typetester.org/
+
 
 ## Browser Testing
 
