@@ -7,6 +7,8 @@ A one page list of all the things you'll need to work at KDI - some more importa
 ## Tools
 * Fonts
 https://www.typetester.org/
+* Graphics
+http://dummyimage.com/
 
 
 ## Browser Testing
