@@ -15,3 +15,4 @@ In 2009 when Steve Jobs went on medical leave, Tim Cook laid out Apple’s manif
 * [5 Manifestos for Art, Life & Business](http://99u.com/articles/7005/5-manifestos-for-art-life-business)
 * [Talking Type](http://jessicahische.is/talkingtype) by [@jessicahische](http://twitter.com/jessicahische)
 * [7 Rules for Creating Gorgeous UI (Part 1)](https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-1-559d4e805cda)
+* [Why great people get hired. What I learned after 400 interviews.](https://www.linkedin.com/pulse/why-great-people-get-hired-what-i-learned-after-400-eric-holmen)
