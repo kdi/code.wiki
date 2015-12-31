@@ -17,6 +17,8 @@ In 2009 when Steve Jobs went on medical leave, Tim Cook laid out Apple’s manif
 * [7 Rules for Creating Gorgeous UI (Part 1)](https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-1-559d4e805cda)
 * [Why great people get hired. What I learned after 400 interviews.](https://www.linkedin.com/pulse/why-great-people-get-hired-what-i-learned-after-400-eric-holmen)
 * [10 Commandments from Mickey Mouse](http://27gen.com/2014/12/10/10-commandments-from-mickey-mouse/)
+
+
 ## Presentations
 
 * [Performance and Fault Tolerance for the Netflix API](http://www.slideshare.net/benjchristensen/june-28th-meetup)
