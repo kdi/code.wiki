@@ -16,3 +16,7 @@ http://dummyimage.com/
 * Ringmark: http://rng.io/
 * PageSpeed Insights: https://developers.google.com/speed/pagespeed/insights
 * CSSstats: http://cssstats.com/
+
+## SSL
+
+What's My Chain Cert? - https://whatsmychaincert.com/
