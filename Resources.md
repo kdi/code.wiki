@@ -19,4 +19,4 @@ http://dummyimage.com/
 
 ## SSL
 
-What's My Chain Cert? - https://whatsmychaincert.com/
+* What's My Chain Cert? - https://whatsmychaincert.com/
