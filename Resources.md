@@ -9,6 +9,9 @@ A one page list of all the things you'll need to work at KDI - some more importa
 https://www.typetester.org/
 * Graphics
 http://dummyimage.com/
+* Text
+- [Punycode converter](https://www.punycoder.com)
+- [Line Break Removal Tool](http://www.textfixer.com/tools/remove-line-breaks.php)
 
 
 ## Browser Testing
