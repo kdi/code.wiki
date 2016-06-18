@@ -26,3 +26,4 @@ A one page list of all the things you'll need to work at KDI - some more importa
 ## SSL
 
 * What's My Chain Cert? - https://whatsmychaincert.com/
+* Let's Encrypt resources - https://letsencrypt.org/certificates/
