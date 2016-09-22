@@ -11,6 +11,7 @@ A one page list of all the things you'll need to work at KDI - some more importa
 
 ### Graphics
 * http://dummyimage.com/
+* https://visualhunt.com
 
 ### Text
 * [Punycode converter](https://www.punycoder.com)
