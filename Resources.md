@@ -23,6 +23,7 @@ A one page list of all the things you'll need to work at KDI - some more importa
 * Ringmark: http://rng.io/
 * PageSpeed Insights: https://developers.google.com/speed/pagespeed/insights
 * CSSstats: http://cssstats.com/
+* WebGL report: https://browserleaks.com/webgl
 
 ## SSL
 
