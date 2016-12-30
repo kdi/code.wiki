@@ -12,6 +12,7 @@ A one page list of all the things you'll need to work at KDI - some more importa
 ### Graphics
 * http://dummyimage.com/
 * https://visualhunt.com
+* (Color) Test Card: http://reeddesign.co.uk/testcard.htm
 
 ### Text
 * [Punycode converter](https://www.punycoder.com)
