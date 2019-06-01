@@ -20,7 +20,14 @@ Non important commits (like fixing whitespace) use the ```zzz``` emoji
 :zzz: don't pay attention to me
 ```
 
-New builds, mostly of libs have the ```wrench``` emoji:
+
+Non important commits (like fixing whitespace) use the ```zzz``` emoji
+```
+:zzz: don't pay attention to me
+```
+
+
+New builds, or test deployments have the ```wrench``` emoji:
 ```
 :wrench: build X.X.X
 ```
