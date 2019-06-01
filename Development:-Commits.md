@@ -33,4 +33,4 @@ When releasing we tag and assign the ```gem``` icon
 
 ## Further reading
 
-* [Release cycles](./Development:-Release-cycles)
+* [Release cycles](./Development:-Releases)
