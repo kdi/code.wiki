@@ -15,19 +15,22 @@ Bugfixes use the ```zap``` emoji:
 :zap: this is a bugfix
 ```
 
+Featured commits (like introducing new sought after features) use the ```star``` emoji
+```
+:star: this is happening!
+```
+
+Commits that alter a lot of the previous code and may introduce breaking changes use the ```boom``` emoji
+```
+:boom: this is going to hurt :P 
+```
+
 Non important commits (like fixing whitespace) use the ```zzz``` emoji
 ```
 :zzz: don't pay attention to me
 ```
 
-
-Non important commits (like fixing whitespace) use the ```zzz``` emoji
-```
-:zzz: don't pay attention to me
-```
-
-
-New builds, or test deployments have the ```wrench``` emoji:
+New builds or test deployments have the ```wrench``` emoji:
 ```
 :wrench: build X.X.X
 ```
