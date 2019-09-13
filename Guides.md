@@ -13,6 +13,7 @@ Simply put, this is the definitive place on how we work.
 
 * [Commits](./Development:-Commits)
 * [Releases](./Development:-Releases)
+* [Wordpress](./Development:-Wordpress)
 
 
 Remember: 
